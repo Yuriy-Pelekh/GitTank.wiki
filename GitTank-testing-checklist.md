@@ -23,7 +23,7 @@ Log has a date stamp
 Log has detailed info about related error
 
 ***
-# Open terminal from the app
+# Terminal
 ### Checklist for testing the terminal
 * The terminal (currently, Git Bash) is opened after clicking the 'Terminal' button.
 * The new terminal can be opened as many times as needed.
@@ -36,7 +36,7 @@ Log has detailed info about related error
 * Git Bash is not installed on the PC.
 
 ***
-# Enable GitTank Config from inside the app
+# GitTank Settings
 ### Checklist for testing the Settings window
 * Clicking the 'Settings' button opens the Settings Window.
 * On the Settings Window, there are all the required elements (the container for the list of repositories; 'Add', 'Remove', 'Save' buttons; 'Default Repository' and 'Default Branch' dropdowns):

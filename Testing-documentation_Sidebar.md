@@ -1,1 +1,0 @@
-Testing checklists, test cases, clarifications.
